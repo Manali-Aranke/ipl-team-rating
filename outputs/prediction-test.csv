@@ -1,0 +1,5 @@
+rule,matches_with_a_pick,picked_the_winner,share,low_95,high_95
+Side batting second,1234,672,54.5%,51.7%,57.2%
+Better win share so far,1209,638,52.8%,50.0%,55.6%
+Higher rating,1227,641,52.2%,49.4%,55.0%
+Toss winner,1234,634,51.4%,48.6%,54.2%

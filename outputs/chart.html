@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>IPL team rating: does it pick the winner?</title>
+<style>
+body{margin:0;padding:28px;background:#fbf8f1;color:#102f27;font:16px/1.45 system-ui,sans-serif}
+h1{margin:0 0 4px;font-size:26px} p{margin:0 0 22px;max-width:820px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+section{background:#fff;border:1px solid #e2dccb;border-radius:12px;padding:18px 20px}
+h2{margin:0 0 12px;font-size:18px}
+.row{display:grid;grid-template-columns:150px 1fr 54px 104px;gap:10px;align-items:center;margin:9px 0;font-size:14px}
+.row i{position:relative;height:16px;border-radius:3px;background:#eef0e8}
+.row i:after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:2px solid #102f27}
+.row u{display:block;height:100%;border-radius:3px;background:#b9c8bc}
+.row b{font-weight:600;text-align:right} .row em{font-style:normal;color:#4c5e56;font-size:13px}
+.on span,.on b{font-weight:700} .on u{background:#185844}
+.n{margin:14px 0 0;font-size:13px;color:#4c5e56}
+small{display:block;margin-top:18px;color:#4c5e56}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+</style>
+<h1>The higher rated team wins about half the time</h1>
+<p>Every decided IPL match from 2008 to 2026. Each pick uses only the matches played before it.
+The dark line marks 50%, the result of a coin flip.</p>
+<div class="grid"><section><h2>How often each rule picks the winner</h2><div class="row"><span>Side batting second</span><i><u style="width:54.5%"></u></i><b>54.5%</b><em>672 of 1,234</em></div><div class="row"><span>Better win share so far</span><i><u style="width:52.8%"></u></i><b>52.8%</b><em>638 of 1,209</em></div><div class="row on"><span>Higher rating</span><i><u style="width:52.2%"></u></i><b>52.2%</b><em>641 of 1,227</em></div><div class="row"><span>Toss winner</span><i><u style="width:51.4%"></u></i><b>51.4%</b><em>634 of 1,234</em></div><p class="n">Only the side batting second is clearly above 50%.</p></section><section><h2>Rating favourite, by the gap between the two ratings</h2><div class="row"><span>0 to 10 points</span><i><u style="width:52.1%"></u></i><b>52.1%</b><em>310 of 595</em></div><div class="row"><span>10 to 20 points</span><i><u style="width:52.2%"></u></i><b>52.2%</b><em>193 of 370</em></div><div class="row"><span>20 to 40 points</span><i><u style="width:52.7%"></u></i><b>52.7%</b><em>106 of 201</em></div><div class="row"><span>40 points or more</span><i><u style="width:52.5%"></u></i><b>52.5%</b><em>32 of 61</em></div><p class="n">A wider gap does not make the favourite any safer.</p></section></div>
+<small>Match data: Cricsheet (cricsheet.org), Open Data Commons Attribution License 1.0.</small></html>
