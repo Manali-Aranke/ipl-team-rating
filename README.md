@@ -2,6 +2,26 @@
 
 In my 2023 MSc dissertation I ranked IPL teams with a points rule taken from the ICC's one-day team rating method. I called the ranking fair and accurate, and I never tested it. This repository rebuilds the rating so that it holds up, then asks the question I skipped: does it pick the winner of the next match?
 
+**Tools:** Python, VS Code, pandas, Excel. **Portfolio:** [manaliaranke.vercel.app](https://manaliaranke.vercel.app)
+
+## The 2023 original, in Python
+
+![The points rule in VS Code, from my dissertation](original-2023/vscode-points-rule.png)
+
+How I built it:
+
+1. Took the match results for the 16 seasons from 2008 to 2023 from a public Kaggle data set and kept one Excel file per season: date, the two teams, season, match id and winner.
+2. Wrote the points rule in Python, in VS Code, with pandas.
+3. Ran it for each season, then added the 16 seasons together.
+4. Divided the totals by matches played to get a rating.
+5. Charted the average score per season, the win percentage per season and a heatmap of win percentage by home team and season, with matplotlib and seaborn.
+
+![Average score per season, from my dissertation](original-2023/chart-seasonal-trend.png)
+
+![Match win percentage by home team and season, from my dissertation](original-2023/chart-home-win-percentage.png)
+
+## The 2026 rebuild
+
 ![How often each rule picks the winner](outputs/chart.png)
 
 ## The question
